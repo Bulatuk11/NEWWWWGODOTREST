@@ -1,0 +1,189 @@
+{
+  "rocket_launcher": {
+    "gripOrigin": [
+      0,
+      -0.072,
+      0.035
+    ],
+    "muzzlePos": [
+      0,
+      0.032,
+      -0.59
+    ],
+    "magRestY": -0.115,
+    "pumpRestZ": -0.29,
+    "hasRemovableMag": false,
+    "hasShotgunPump": false,
+    "bytes": 70952
+  },
+  "assault_rifle": {
+    "gripOrigin": [
+      0,
+      -0.084,
+      0.088
+    ],
+    "muzzlePos": [
+      0,
+      0.022,
+      -0.74
+    ],
+    "magRestY": -0.07,
+    "pumpRestZ": -0.29,
+    "hasRemovableMag": true,
+    "hasShotgunPump": false,
+    "bytes": 92092
+  },
+  "lr300": {
+    "gripOrigin": [
+      0,
+      -0.084,
+      0.088
+    ],
+    "muzzlePos": [
+      0,
+      0.022,
+      -0.6799999999999999
+    ],
+    "magRestY": -0.07,
+    "pumpRestZ": -0.29,
+    "hasRemovableMag": true,
+    "hasShotgunPump": false,
+    "bytes": 91864
+  },
+  "semi_auto_rifle": {
+    "gripOrigin": [
+      0,
+      -0.084,
+      0.088
+    ],
+    "muzzlePos": [
+      0,
+      0.022,
+      -0.6799999999999999
+    ],
+    "magRestY": -0.07,
+    "pumpRestZ": -0.29,
+    "hasRemovableMag": true,
+    "hasShotgunPump": false,
+    "bytes": 92052
+  },
+  "bolt_sniper": {
+    "gripOrigin": [
+      0,
+      -0.084,
+      0.088
+    ],
+    "muzzlePos": [
+      0,
+      0.022,
+      -0.8400000000000001
+    ],
+    "magRestY": -0.115,
+    "pumpRestZ": -0.29,
+    "hasRemovableMag": false,
+    "hasShotgunPump": false,
+    "bytes": 93356
+  },
+  "mp5": {
+    "gripOrigin": [
+      0,
+      -0.082,
+      0.086
+    ],
+    "muzzlePos": [
+      0,
+      0.028,
+      -0.45
+    ],
+    "magRestY": -0.055,
+    "pumpRestZ": -0.29,
+    "hasRemovableMag": true,
+    "hasShotgunPump": false,
+    "bytes": 79392
+  },
+  "smg": {
+    "gripOrigin": [
+      0,
+      -0.082,
+      0.086
+    ],
+    "muzzlePos": [
+      0,
+      0.028,
+      -0.41000000000000003
+    ],
+    "magRestY": -0.055,
+    "pumpRestZ": -0.29,
+    "hasRemovableMag": true,
+    "hasShotgunPump": false,
+    "bytes": 79392
+  },
+  "pump_shotgun": {
+    "gripOrigin": [
+      0,
+      -0.075,
+      0.105
+    ],
+    "muzzlePos": [
+      0,
+      0.028,
+      -0.7200000000000001
+    ],
+    "magRestY": -0.115,
+    "pumpRestZ": -0.29,
+    "hasRemovableMag": false,
+    "hasShotgunPump": true,
+    "bytes": 67912
+  },
+  "waterpipe_shotgun": {
+    "gripOrigin": [
+      0,
+      -0.075,
+      0.105
+    ],
+    "muzzlePos": [
+      0,
+      0.028,
+      -0.66
+    ],
+    "magRestY": -0.115,
+    "pumpRestZ": -0.29,
+    "hasRemovableMag": false,
+    "hasShotgunPump": true,
+    "bytes": 67792
+  },
+  "revolver": {
+    "gripOrigin": [
+      0,
+      -0.076,
+      0.084
+    ],
+    "muzzlePos": [
+      0,
+      0.031,
+      -0.295
+    ],
+    "magRestY": -0.115,
+    "pumpRestZ": -0.29,
+    "hasRemovableMag": false,
+    "hasShotgunPump": false,
+    "bytes": 52408
+  },
+  "m92_pistol": {
+    "gripOrigin": [
+      0,
+      -0.075,
+      0.074
+    ],
+    "muzzlePos": [
+      0,
+      0.026,
+      -0.185
+    ],
+    "magRestY": -0.115,
+    "pumpRestZ": -0.29,
+    "hasRemovableMag": false,
+    "hasShotgunPump": false,
+    "bytes": 47776
+  }
+}

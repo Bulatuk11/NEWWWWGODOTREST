@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <filter id="ds" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="1.8" stdDeviation="1.5" flood-color="#05070a" flood-opacity="0.72"/>
+    </filter>
+    <linearGradient id="magSteel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="50%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#ds)">
+    <path d="M21 12h15c1 12 4 24 11 35l-12 6c-7-11-11-24-14-41z" fill="url(#magSteel)" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M24 12h9v5h-9z" fill="url(#brass)"/>
+    <path d="M27 25h8M29 33h8M32 41h8" stroke="#1e293b" stroke-width="2" stroke-linecap="round"/>
+    <rect x="33" y="46" width="15" height="6" rx="1.5" transform="rotate(-24 33 46)" fill="#1e293b" stroke="#0f172a" stroke-width="1.5"/>
+  </g>
+</svg>

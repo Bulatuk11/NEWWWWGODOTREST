@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <filter id="ds" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="1.8" stdDeviation="1.5" flood-color="#05070a" flood-opacity="0.72"/>
+    </filter>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c9854c"/>
+      <stop offset="50%" stop-color="#8b4f26"/>
+      <stop offset="100%" stop-color="#4e2910"/>
+    </linearGradient>
+    <linearGradient id="woodLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e7be89"/>
+      <stop offset="55%" stop-color="#bd8449"/>
+      <stop offset="100%" stop-color="#7c4b23"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dbe2ea"/>
+      <stop offset="45%" stop-color="#7b8796"/>
+      <stop offset="100%" stop-color="#2b3340"/>
+    </linearGradient>
+    <linearGradient id="darkMetal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#647080"/>
+      <stop offset="48%" stop-color="#333c48"/>
+      <stop offset="100%" stop-color="#171c23"/>
+    </linearGradient>
+    <linearGradient id="gunmetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9aa6b5"/>
+      <stop offset="45%" stop-color="#4b5563"/>
+      <stop offset="100%" stop-color="#181e27"/>
+    </linearGradient>
+    <linearGradient id="rustIron" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a86442"/>
+      <stop offset="50%" stop-color="#6f4331"/>
+      <stop offset="100%" stop-color="#382520"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="50%" stop-color="#d99b1e"/>
+      <stop offset="100%" stop-color="#7c4e09"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fdba74"/>
+      <stop offset="50%" stop-color="#c25921"/>
+      <stop offset="100%" stop-color="#6a280b"/>
+    </linearGradient>
+    <linearGradient id="rope" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dfc293"/>
+      <stop offset="55%" stop-color="#ad8651"/>
+      <stop offset="100%" stop-color="#684a26"/>
+    </linearGradient>
+    <linearGradient id="burlap" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d2b68a"/>
+      <stop offset="55%" stop-color="#9e7f54"/>
+      <stop offset="100%" stop-color="#5d462b"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#cbd2da"/>
+      <stop offset="50%" stop-color="#7e8792"/>
+      <stop offset="100%" stop-color="#3f4650"/>
+    </linearGradient>
+    <linearGradient id="sulfurG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef9c3"/>
+      <stop offset="45%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#854d0e"/>
+    </linearGradient>
+    <linearGradient id="hqmG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="45%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="military" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6e8050"/>
+      <stop offset="55%" stop-color="#455233"/>
+      <stop offset="100%" stop-color="#222a19"/>
+    </linearGradient>
+    <linearGradient id="hazmatG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="55%" stop-color="#ca8a04"/>
+      <stop offset="100%" stop-color="#713f12"/>
+    </linearGradient>
+    <linearGradient id="medRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f87171"/>
+      <stop offset="55%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#7f1d1d"/>
+    </linearGradient>
+    <linearGradient id="medGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6ee7b7"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#065f46"/>
+    </linearGradient>
+    <linearGradient id="blueGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+    <linearGradient id="meatG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e0665c"/>
+      <stop offset="55%" stop-color="#a8322b"/>
+      <stop offset="100%" stop-color="#5c1714"/>
+    </linearGradient>
+    <linearGradient id="cookedG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b46b42"/>
+      <stop offset="55%" stop-color="#753a1d"/>
+      <stop offset="100%" stop-color="#3a190a"/>
+    </linearGradient>
+    <linearGradient id="boneG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#faf5e8"/>
+      <stop offset="60%" stop-color="#d6cbb5"/>
+      <stop offset="100%" stop-color="#8c806a"/>
+    </linearGradient>
+    <linearGradient id="bpBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="55%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="leatherG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a8653c"/>
+      <stop offset="55%" stop-color="#6d3a1c"/>
+      <stop offset="100%" stop-color="#3a1d0b"/>
+    </linearGradient>
+    <linearGradient id="kc_green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="60%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#14532d"/>
+    </linearGradient>
+    <linearGradient id="kc_blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="60%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="kc_red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f87171"/>
+      <stop offset="60%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#7f1d1d"/>
+    </linearGradient>
+  </defs><g filter="url(#ds)">
+    <path d="M18 33c0-11 6-18 14-18s14 7 14 18v13H18z" fill="url(#burlap)" stroke="#291b0c" stroke-width="2.2" stroke-linejoin="round"/>
+    <rect x="21" y="25" width="22" height="9" rx="3" fill="#181c22"/>
+    <circle cx="27" cy="29.5" r="2.1" fill="#e2e8f0"/>
+    <circle cx="37" cy="29.5" r="2.1" fill="#e2e8f0"/>
+    <path d="M19 21c8 2 18 2 26 0M19 40c8 2 18 2 26 0" stroke="#5c4024" stroke-width="1.6"/></g></svg>

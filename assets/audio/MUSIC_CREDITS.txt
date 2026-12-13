@@ -1,0 +1,9 @@
+CASE SURVIVAL — Menu Music Attribution & License
+
+File: /public/assets/audio/ambient/music_menu.mp3
+Title: Dark Ambient Drone
+Author: Tsorthan Grove
+Source: https://opengameart.org/content/dark-ambient-drone
+Direct File: https://opengameart.org/sites/default/files/dark_ambient_drone.mp3
+License: CC0 1.0 Universal (Public Domain Dedication)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/

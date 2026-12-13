@@ -1,0 +1,1100 @@
+{
+  "barrelBreakMaxHp": 50,
+  "configs": {
+    "barrel": {
+      "type": "barrel",
+      "slotCount": 12,
+      "respawnMs": 180000,
+      "breakable": true,
+      "maxHp": 50,
+      "rules": [
+        {
+          "chance": 1,
+          "pool": [
+            {
+              "itemId": "scrap",
+              "minQty": 4,
+              "maxQty": 11,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 0.96,
+          "pool": [
+            {
+              "itemId": "low_grade_fuel",
+              "minQty": 10,
+              "maxQty": 24,
+              "weight": 22
+            },
+            {
+              "itemId": "metal_frag",
+              "minQty": 18,
+              "maxQty": 42,
+              "weight": 24
+            },
+            {
+              "itemId": "cloth",
+              "minQty": 12,
+              "maxQty": 28,
+              "weight": 18
+            },
+            {
+              "itemId": "wire",
+              "minQty": 2,
+              "maxQty": 5,
+              "weight": 12
+            },
+            {
+              "itemId": "metal_pipe",
+              "minQty": 1,
+              "maxQty": 2,
+              "weight": 10
+            },
+            {
+              "itemId": "gears",
+              "minQty": 1,
+              "maxQty": 2,
+              "weight": 9
+            },
+            {
+              "itemId": "sewing_kit",
+              "minQty": 1,
+              "maxQty": 2,
+              "weight": 8
+            }
+          ]
+        },
+        {
+          "chance": 0.34,
+          "pool": [
+            {
+              "itemId": "antirad_pills",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 6
+            },
+            {
+              "itemId": "bandage",
+              "minQty": 1,
+              "maxQty": 2,
+              "weight": 5
+            },
+            {
+              "itemId": "cloth",
+              "minQty": 10,
+              "maxQty": 18,
+              "weight": 4
+            }
+          ]
+        },
+        {
+          "chance": 0.22,
+          "pool": [
+            {
+              "itemId": "blueprint_fragment",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 6
+            },
+            {
+              "itemId": "metal_spring",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 4
+            }
+          ]
+        }
+      ]
+    },
+    "crate_wood": {
+      "type": "crate_wood",
+      "slotCount": 12,
+      "respawnMs": 240000,
+      "rules": [
+        {
+          "chance": 1,
+          "pool": [
+            {
+              "itemId": "scrap",
+              "minQty": 10,
+              "maxQty": 25,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 0.9,
+          "pool": [
+            {
+              "itemId": "metal_hatchet",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 14
+            },
+            {
+              "itemId": "metal_pickaxe",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 14
+            },
+            {
+              "itemId": "crossbow",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 11,
+              "ammo": 1
+            },
+            {
+              "itemId": "waterpipe_shotgun",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 10,
+              "ammo": 1
+            },
+            {
+              "itemId": "bone_knife",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 12
+            },
+            {
+              "itemId": "burlap_clothes",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 14
+            }
+          ]
+        },
+        {
+          "chance": 0.85,
+          "pool": [
+            {
+              "itemId": "bandage",
+              "minQty": 2,
+              "maxQty": 4,
+              "weight": 12
+            },
+            {
+              "itemId": "low_grade_fuel",
+              "minQty": 12,
+              "maxQty": 24,
+              "weight": 8
+            }
+          ]
+        },
+        {
+          "chance": 0.52,
+          "pool": [
+            {
+              "itemId": "shotgun_shell",
+              "minQty": 6,
+              "maxQty": 12,
+              "weight": 10
+            },
+            {
+              "itemId": "arrow",
+              "minQty": 8,
+              "maxQty": 16,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 0.36,
+          "pool": [
+            {
+              "itemId": "sewing_kit",
+              "minQty": 1,
+              "maxQty": 2,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 0.16,
+          "pool": [
+            {
+              "itemId": "keycard_green",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 10
+            }
+          ]
+        }
+      ]
+    },
+    "crate_component": {
+      "type": "crate_component",
+      "slotCount": 12,
+      "respawnMs": 240000,
+      "rules": [
+        {
+          "chance": 1,
+          "pool": [
+            {
+              "itemId": "scrap",
+              "minQty": 14,
+              "maxQty": 30,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 0.95,
+          "pool": [
+            {
+              "itemId": "gears",
+              "minQty": 2,
+              "maxQty": 4,
+              "weight": 14
+            },
+            {
+              "itemId": "metal_spring",
+              "minQty": 1,
+              "maxQty": 2,
+              "weight": 11
+            },
+            {
+              "itemId": "sheet_metal",
+              "minQty": 1,
+              "maxQty": 2,
+              "weight": 11
+            },
+            {
+              "itemId": "circuit_board",
+              "minQty": 1,
+              "maxQty": 2,
+              "weight": 9
+            }
+          ]
+        },
+        {
+          "chance": 0.92,
+          "pool": [
+            {
+              "itemId": "metal_pipe",
+              "minQty": 2,
+              "maxQty": 4,
+              "weight": 14
+            },
+            {
+              "itemId": "wire",
+              "minQty": 4,
+              "maxQty": 8,
+              "weight": 12
+            },
+            {
+              "itemId": "sewing_kit",
+              "minQty": 2,
+              "maxQty": 3,
+              "weight": 11
+            },
+            {
+              "itemId": "battery_small",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 7
+            }
+          ]
+        },
+        {
+          "chance": 0.34,
+          "pool": [
+            {
+              "itemId": "keycard_green",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 10
+            },
+            {
+              "itemId": "handmade_sight",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 8
+            },
+            {
+              "itemId": "weapon_flashlight",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 8
+            }
+          ]
+        }
+      ]
+    },
+    "crate_medical": {
+      "type": "crate_medical",
+      "slotCount": 12,
+      "respawnMs": 240000,
+      "rules": [
+        {
+          "chance": 1,
+          "pool": [
+            {
+              "itemId": "medical_syringe",
+              "minQty": 1,
+              "maxQty": 2,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 0.95,
+          "pool": [
+            {
+              "itemId": "bandage",
+              "minQty": 3,
+              "maxQty": 5,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 0.9,
+          "pool": [
+            {
+              "itemId": "antirad_pills",
+              "minQty": 1,
+              "maxQty": 2,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 0.48,
+          "pool": [
+            {
+              "itemId": "medkit",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 10
+            },
+            {
+              "itemId": "water_bottle",
+              "minQty": 1,
+              "maxQty": 2,
+              "weight": 6
+            }
+          ]
+        }
+      ]
+    },
+    "crate_military": {
+      "type": "crate_military",
+      "slotCount": 12,
+      "respawnMs": 360000,
+      "rules": [
+        {
+          "chance": 1,
+          "pool": [
+            {
+              "itemId": "scrap",
+              "minQty": 24,
+              "maxQty": 48,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 0.96,
+          "pool": [
+            {
+              "itemId": "high_quality_metal",
+              "minQty": 6,
+              "maxQty": 16,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 0.92,
+          "pool": [
+            {
+              "itemId": "m92_pistol",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 14,
+              "ammo": 15
+            },
+            {
+              "itemId": "smg",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 13,
+              "ammo": 24
+            },
+            {
+              "itemId": "mp5",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 10,
+              "ammo": 30
+            },
+            {
+              "itemId": "semi_auto_rifle",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 11,
+              "ammo": 16
+            },
+            {
+              "itemId": "pump_shotgun",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 12,
+              "ammo": 6
+            },
+            {
+              "itemId": "hazmat_suit",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 10
+            },
+            {
+              "itemId": "roadsign_armor",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 11
+            }
+          ]
+        },
+        {
+          "chance": 0.9,
+          "pool": [
+            {
+              "itemId": "pistol_ammo",
+              "minQty": 20,
+              "maxQty": 32,
+              "weight": 10
+            },
+            {
+              "itemId": "rifle_ammo",
+              "minQty": 20,
+              "maxQty": 32,
+              "weight": 10
+            },
+            {
+              "itemId": "shotgun_shell",
+              "minQty": 10,
+              "maxQty": 16,
+              "weight": 9
+            }
+          ]
+        },
+        {
+          "chance": 0.85,
+          "pool": [
+            {
+              "itemId": "medical_syringe",
+              "minQty": 2,
+              "maxQty": 3,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 0.56,
+          "pool": [
+            {
+              "itemId": "keycard_blue",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 10
+            },
+            {
+              "itemId": "satchel_charge",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 8
+            },
+            {
+              "itemId": "tech_trash",
+              "minQty": 1,
+              "maxQty": 2,
+              "weight": 9
+            },
+            {
+              "itemId": "holo_sight",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 8
+            },
+            {
+              "itemId": "silencer",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 8
+            },
+            {
+              "itemId": "weapon_flashlight",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 9
+            },
+            {
+              "itemId": "extended_mag",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 7
+            }
+          ]
+        }
+      ]
+    },
+    "crate_elite": {
+      "type": "crate_elite",
+      "slotCount": 12,
+      "respawnMs": 600000,
+      "rules": [
+        {
+          "chance": 1,
+          "pool": [
+            {
+              "itemId": "scrap",
+              "minQty": 55,
+              "maxQty": 95,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 1,
+          "pool": [
+            {
+              "itemId": "high_quality_metal",
+              "minQty": 18,
+              "maxQty": 36,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 0.96,
+          "pool": [
+            {
+              "itemId": "lr300",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 12,
+              "ammo": 30
+            },
+            {
+              "itemId": "assault_rifle",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 12,
+              "ammo": 30
+            },
+            {
+              "itemId": "bolt_sniper",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 8,
+              "ammo": 4
+            },
+            {
+              "itemId": "mp5",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 11,
+              "ammo": 30
+            }
+          ]
+        },
+        {
+          "chance": 0.92,
+          "pool": [
+            {
+              "itemId": "metal_chestplate",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 12
+            },
+            {
+              "itemId": "heavy_armor",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 9
+            },
+            {
+              "itemId": "hazmat_suit",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 0.78,
+          "pool": [
+            {
+              "itemId": "c4_charge",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 8
+            },
+            {
+              "itemId": "rocket",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 8
+            },
+            {
+              "itemId": "targeting_computer",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 10
+            },
+            {
+              "itemId": "battery_large",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 0.95,
+          "pool": [
+            {
+              "itemId": "rifle_ammo",
+              "minQty": 30,
+              "maxQty": 45,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 0.9,
+          "pool": [
+            {
+              "itemId": "tech_trash",
+              "minQty": 3,
+              "maxQty": 5,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 0.62,
+          "pool": [
+            {
+              "itemId": "holo_sight",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 10
+            },
+            {
+              "itemId": "laser_sight",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 9
+            },
+            {
+              "itemId": "silencer",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 9
+            },
+            {
+              "itemId": "extended_mag",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 9
+            }
+          ]
+        }
+      ]
+    },
+    "crate_secret": {
+      "type": "crate_secret",
+      "slotCount": 12,
+      "respawnMs": 420000,
+      "rules": [
+        {
+          "chance": 1,
+          "pool": [
+            {
+              "itemId": "scrap",
+              "minQty": 30,
+              "maxQty": 55,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 0.95,
+          "pool": [
+            {
+              "itemId": "keycard_red",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 9
+            },
+            {
+              "itemId": "keycard_blue",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 11
+            }
+          ]
+        },
+        {
+          "chance": 0.92,
+          "pool": [
+            {
+              "itemId": "blueprint_fragment",
+              "minQty": 1,
+              "maxQty": 2,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 0.9,
+          "pool": [
+            {
+              "itemId": "salvaged_icepick",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 10
+            },
+            {
+              "itemId": "salvaged_axe",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 10
+            },
+            {
+              "itemId": "jackhammer",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 8
+            },
+            {
+              "itemId": "hazmat_suit",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 10
+            },
+            {
+              "itemId": "cctv_camera",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 8
+            }
+          ]
+        },
+        {
+          "chance": 0.85,
+          "pool": [
+            {
+              "itemId": "tech_trash",
+              "minQty": 2,
+              "maxQty": 3,
+              "weight": 10
+            }
+          ]
+        }
+      ]
+    },
+    "crate_red": {
+      "type": "crate_red",
+      "slotCount": 12,
+      "respawnMs": 360000,
+      "rules": [
+        {
+          "chance": 1,
+          "pool": [
+            {
+              "itemId": "scrap",
+              "minQty": 28,
+              "maxQty": 52,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 0.94,
+          "pool": [
+            {
+              "itemId": "high_quality_metal",
+              "minQty": 6,
+              "maxQty": 14,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 0.9,
+          "pool": [
+            {
+              "itemId": "gears",
+              "minQty": 2,
+              "maxQty": 4,
+              "weight": 12
+            },
+            {
+              "itemId": "metal_spring",
+              "minQty": 2,
+              "maxQty": 3,
+              "weight": 12
+            },
+            {
+              "itemId": "metal_pipe",
+              "minQty": 2,
+              "maxQty": 4,
+              "weight": 10
+            },
+            {
+              "itemId": "tech_trash",
+              "minQty": 1,
+              "maxQty": 2,
+              "weight": 9
+            }
+          ]
+        },
+        {
+          "chance": 0.72,
+          "pool": [
+            {
+              "itemId": "smg",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 11,
+              "ammo": 24
+            },
+            {
+              "itemId": "semi_auto_rifle",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 10,
+              "ammo": 16
+            },
+            {
+              "itemId": "m92_pistol",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 13,
+              "ammo": 15
+            },
+            {
+              "itemId": "pump_shotgun",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 11,
+              "ammo": 6
+            },
+            {
+              "itemId": "hazmat_suit",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 12
+            }
+          ]
+        },
+        {
+          "chance": 0.85,
+          "pool": [
+            {
+              "itemId": "rifle_ammo",
+              "minQty": 16,
+              "maxQty": 28,
+              "weight": 10
+            },
+            {
+              "itemId": "pistol_ammo",
+              "minQty": 18,
+              "maxQty": 30,
+              "weight": 10
+            },
+            {
+              "itemId": "medical_syringe",
+              "minQty": 1,
+              "maxQty": 3,
+              "weight": 12
+            }
+          ]
+        },
+        {
+          "chance": 0.48,
+          "pool": [
+            {
+              "itemId": "keycard_blue",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 8
+            },
+            {
+              "itemId": "keycard_green",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 12
+            },
+            {
+              "itemId": "handmade_sight",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 9
+            },
+            {
+              "itemId": "silencer",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 7
+            },
+            {
+              "itemId": "weapon_flashlight",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 8
+            }
+          ]
+        }
+      ]
+    },
+    "airdrop": {
+      "type": "airdrop",
+      "slotCount": 12,
+      "respawnMs": 0,
+      "rules": [
+        {
+          "chance": 1,
+          "pool": [
+            {
+              "itemId": "scrap",
+              "minQty": 75,
+              "maxQty": 110,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 1,
+          "pool": [
+            {
+              "itemId": "high_quality_metal",
+              "minQty": 28,
+              "maxQty": 40,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 1,
+          "pool": [
+            {
+              "itemId": "lr300",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 10,
+              "ammo": 30
+            },
+            {
+              "itemId": "assault_rifle",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 10,
+              "ammo": 30
+            },
+            {
+              "itemId": "bolt_sniper",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 8,
+              "ammo": 4
+            },
+            {
+              "itemId": "rocket_launcher",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 6,
+              "ammo": 1
+            }
+          ]
+        },
+        {
+          "chance": 1,
+          "pool": [
+            {
+              "itemId": "heavy_armor",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 0.95,
+          "pool": [
+            {
+              "itemId": "c4_charge",
+              "minQty": 2,
+              "maxQty": 2,
+              "weight": 10
+            },
+            {
+              "itemId": "rocket",
+              "minQty": 2,
+              "maxQty": 2,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 1,
+          "pool": [
+            {
+              "itemId": "rifle_ammo",
+              "minQty": 36,
+              "maxQty": 48,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 1,
+          "pool": [
+            {
+              "itemId": "medkit",
+              "minQty": 2,
+              "maxQty": 3,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "chance": 0.8,
+          "pool": [
+            {
+              "itemId": "holo_sight",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 10
+            },
+            {
+              "itemId": "laser_sight",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 10
+            },
+            {
+              "itemId": "silencer",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 9
+            },
+            {
+              "itemId": "extended_mag",
+              "minQty": 1,
+              "maxQty": 1,
+              "weight": 9
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

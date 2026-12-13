@@ -1,0 +1,40 @@
+{
+  "characters": [
+    {
+      "id": "survivor",
+      "name": "Выживший",
+      "subtitle": "Основная 3D-модель (character (8).glb)",
+      "gender": "male",
+      "skinHex": 13145720,
+      "isMale": true
+    }
+  ],
+  "hairStyles": [
+    {
+      "id": "default",
+      "name": "Стандартная"
+    },
+    {
+      "id": "bald",
+      "name": "Бритый"
+    },
+    {
+      "id": "short_crop",
+      "name": "Короткая стрижка"
+    },
+    {
+      "id": "layered",
+      "name": "Слоистая"
+    },
+    {
+      "id": "ponytail",
+      "name": "Хвост"
+    },
+    {
+      "id": "mohawk",
+      "name": "Ирокез"
+    }
+  ],
+  "defaultCharacterId": "survivor",
+  "defaultHairStyle": "default"
+}

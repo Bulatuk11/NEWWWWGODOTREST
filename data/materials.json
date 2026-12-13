@@ -1,0 +1,1564 @@
+{
+  "tiers_twig": {
+    "materialName": "bank:tiers_twig",
+    "color": "#ffffff",
+    "roughness": 0.95,
+    "metalness": 0.02,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/tiers_twig/albedo.png",
+      "normal": "res://assets/textures/pbr/tiers_twig/normal.png",
+      "roughness": "res://assets/textures/pbr/tiers_twig/roughness.png",
+      "ao": "res://assets/textures/pbr/tiers_twig/ao.png"
+    }
+  },
+  "tiers_wood": {
+    "materialName": "bank:tiers_wood",
+    "color": "#ffffff",
+    "roughness": 0.85,
+    "metalness": 0.04,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/tiers_wood/albedo.png",
+      "normal": "res://assets/textures/pbr/tiers_wood/normal.png",
+      "roughness": "res://assets/textures/pbr/tiers_wood/roughness.png",
+      "ao": "res://assets/textures/pbr/tiers_wood/ao.png"
+    }
+  },
+  "tiers_stone": {
+    "materialName": "bank:tiers_stone",
+    "color": "#ffffff",
+    "roughness": 0.92,
+    "metalness": 0.05,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/tiers_stone/albedo.png",
+      "normal": "res://assets/textures/pbr/tiers_stone/normal.png",
+      "roughness": "res://assets/textures/pbr/tiers_stone/roughness.png",
+      "ao": "res://assets/textures/pbr/tiers_stone/ao.png"
+    }
+  },
+  "tiers_metal": {
+    "materialName": "bank:tiers_metal",
+    "color": "#ffffff",
+    "roughness": 0.85,
+    "metalness": 0.9,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/tiers_metal/albedo.png",
+      "normal": "res://assets/textures/pbr/tiers_metal/normal.png",
+      "roughness": "res://assets/textures/pbr/tiers_metal/roughness.png",
+      "ao": "res://assets/textures/pbr/tiers_metal/ao.png",
+      "metalness": "res://assets/textures/pbr/tiers_metal/metalness.png"
+    }
+  },
+  "tiers_armored": {
+    "materialName": "bank:tiers_armored",
+    "color": "#ffffff",
+    "roughness": 0.8,
+    "metalness": 0.95,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/tiers_armored/albedo.png",
+      "normal": "res://assets/textures/pbr/tiers_armored/normal.png",
+      "roughness": "res://assets/textures/pbr/tiers_armored/roughness.png",
+      "ao": "res://assets/textures/pbr/tiers_armored/ao.png",
+      "metalness": "res://assets/textures/pbr/tiers_armored/metalness.png"
+    }
+  },
+  "ghostValid": {
+    "materialName": "bank:ghostValid",
+    "color": "#38bdf8",
+    "roughness": 1,
+    "metalness": 0,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": true,
+    "opacity": 0.45,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      1,
+      1
+    ],
+    "textures": {}
+  },
+  "ghostInvalid": {
+    "materialName": "bank:ghostInvalid",
+    "color": "#ef4444",
+    "roughness": 1,
+    "metalness": 0,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": true,
+    "opacity": 0.45,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      1,
+      1
+    ],
+    "textures": {}
+  },
+  "concrete": {
+    "materialName": "bank:concrete",
+    "color": "#ffffff",
+    "roughness": 0.94,
+    "metalness": 0.04,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      3,
+      3
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/concrete/albedo.png",
+      "normal": "res://assets/textures/pbr/concrete/normal.png",
+      "roughness": "res://assets/textures/pbr/concrete/roughness.png",
+      "ao": "res://assets/textures/pbr/concrete/ao.png"
+    }
+  },
+  "rustMetal": {
+    "materialName": "bank:rustMetal",
+    "color": "#ffffff",
+    "roughness": 0.92,
+    "metalness": 0.85,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/rustMetal/albedo.png",
+      "normal": "res://assets/textures/pbr/rustMetal/normal.png",
+      "roughness": "res://assets/textures/pbr/rustMetal/roughness.png",
+      "ao": "res://assets/textures/pbr/rustMetal/ao.png",
+      "metalness": "res://assets/textures/pbr/rustMetal/metalness.png"
+    }
+  },
+  "darkSteel": {
+    "materialName": "bank:darkSteel",
+    "color": "#ffffff",
+    "roughness": 0.85,
+    "metalness": 0.92,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      1,
+      1
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/darkSteel/albedo.png",
+      "normal": "res://assets/textures/pbr/darkSteel/normal.png",
+      "roughness": "res://assets/textures/pbr/darkSteel/roughness.png",
+      "metalness": "res://assets/textures/pbr/darkSteel/metalness.png"
+    }
+  },
+  "crateWood": {
+    "materialName": "bank:crateWood",
+    "color": "#cba675",
+    "roughness": 0.85,
+    "metalness": 0.04,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/crateWood/albedo.png",
+      "normal": "res://assets/textures/pbr/crateWood/normal.png",
+      "roughness": "res://assets/textures/pbr/crateWood/roughness.png",
+      "ao": "res://assets/textures/pbr/crateWood/ao.png"
+    }
+  },
+  "crateMilitary": {
+    "materialName": "bank:crateMilitary",
+    "color": "#4b5f41",
+    "roughness": 0.65,
+    "metalness": 0.38,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/crateMilitary/albedo.png",
+      "normal": "res://assets/textures/pbr/crateMilitary/normal.png",
+      "roughness": "res://assets/textures/pbr/crateMilitary/roughness.png"
+    }
+  },
+  "crateElite": {
+    "materialName": "bank:crateElite",
+    "color": "#2c4239",
+    "roughness": 0.38,
+    "metalness": 0.68,
+    "emissive": "#1e2b12",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/crateElite/albedo.png",
+      "normal": "res://assets/textures/pbr/crateElite/normal.png",
+      "roughness": "res://assets/textures/pbr/crateElite/roughness.png"
+    }
+  },
+  "crateMedical": {
+    "materialName": "bank:crateMedical",
+    "color": "#e2e8f0",
+    "roughness": 0.52,
+    "metalness": 0.15,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/crateMedical/albedo.png",
+      "normal": "res://assets/textures/pbr/crateMedical/normal.png",
+      "roughness": "res://assets/textures/pbr/crateMedical/roughness.png"
+    }
+  },
+  "crateComponent": {
+    "materialName": "bank:crateComponent",
+    "color": "#c28a2d",
+    "roughness": 0.56,
+    "metalness": 0.44,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/crateComponent/albedo.png",
+      "normal": "res://assets/textures/pbr/crateComponent/normal.png",
+      "roughness": "res://assets/textures/pbr/crateComponent/roughness.png"
+    }
+  },
+  "crateSecret": {
+    "materialName": "bank:crateSecret",
+    "color": "#2a2733",
+    "roughness": 0.42,
+    "metalness": 0.72,
+    "emissive": "#220d12",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/crateSecret/albedo.png",
+      "normal": "res://assets/textures/pbr/crateSecret/normal.png",
+      "roughness": "res://assets/textures/pbr/crateSecret/roughness.png"
+    }
+  },
+  "barrelRed": {
+    "materialName": "bank:barrelRed",
+    "color": "#b8352d",
+    "roughness": 0.58,
+    "metalness": 0.55,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/barrelRed/albedo.png",
+      "normal": "res://assets/textures/pbr/barrelRed/normal.png",
+      "roughness": "res://assets/textures/pbr/barrelRed/roughness.png"
+    }
+  },
+  "barrelBlue": {
+    "materialName": "bank:barrelBlue",
+    "color": "#35699b",
+    "roughness": 0.58,
+    "metalness": 0.55,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/barrelBlue/albedo.png",
+      "normal": "res://assets/textures/pbr/barrelBlue/normal.png",
+      "roughness": "res://assets/textures/pbr/barrelBlue/roughness.png"
+    }
+  },
+  "airdropCrate": {
+    "materialName": "bank:airdropCrate",
+    "color": "#325847",
+    "roughness": 0.5,
+    "metalness": 0.55,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/airdropCrate/albedo.png",
+      "normal": "res://assets/textures/pbr/airdropCrate/normal.png",
+      "roughness": "res://assets/textures/pbr/airdropCrate/roughness.png"
+    }
+  },
+  "terrain": {
+    "materialName": "bank:terrain",
+    "color": "#ffffff",
+    "roughness": 0.94,
+    "metalness": 0.02,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      120,
+      120
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/terrain/albedo.png",
+      "normal": "res://assets/textures/pbr/terrain/normal.png",
+      "roughness": "res://assets/textures/pbr/terrain/roughness.png"
+    }
+  },
+  "water": {
+    "materialName": "bank:water",
+    "color": "#124b60",
+    "roughness": 0.08,
+    "metalness": 0.62,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": true,
+    "opacity": 0.84,
+    "alphaTest": 0,
+    "doubleSided": true,
+    "uvRepeat": [
+      48,
+      48
+    ],
+    "textures": {
+      "normal": "res://assets/textures/pbr/water/normal.png"
+    }
+  },
+  "ice": {
+    "materialName": "bank:ice",
+    "color": "#bfe2f2",
+    "roughness": 0.16,
+    "metalness": 0.18,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": true,
+    "opacity": 0.88,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "normal": "res://assets/textures/pbr/ice/normal.png"
+    }
+  },
+  "waterfall": {
+    "materialName": "bank:waterfall",
+    "color": "#cbeaf7",
+    "roughness": 0.22,
+    "metalness": 0.18,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": true,
+    "opacity": 0.78,
+    "alphaTest": 0,
+    "doubleSided": true,
+    "uvRepeat": [
+      48,
+      48
+    ],
+    "textures": {
+      "normal": "res://assets/textures/pbr/waterfall/normal.png"
+    }
+  },
+  "bark": {
+    "materialName": "bank:bark",
+    "color": "#ffffff",
+    "roughness": 0.94,
+    "metalness": 0.02,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      3
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/bark/albedo.png",
+      "normal": "res://assets/textures/pbr/bark/normal.png",
+      "roughness": "res://assets/textures/pbr/bark/roughness.png",
+      "ao": "res://assets/textures/pbr/bark/ao.png"
+    }
+  },
+  "birchBark": {
+    "materialName": "bank:birchBark",
+    "color": "#ffffff",
+    "roughness": 0.84,
+    "metalness": 0.02,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      1,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/birchBark/albedo.png",
+      "normal": "res://assets/textures/pbr/birchBark/normal.png",
+      "roughness": "res://assets/textures/pbr/birchBark/roughness.png",
+      "ao": "res://assets/textures/pbr/birchBark/ao.png"
+    }
+  },
+  "dryBark": {
+    "materialName": "bank:dryBark",
+    "color": "#9b9085",
+    "roughness": 0.96,
+    "metalness": 0.01,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      3
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/dryBark/albedo.png",
+      "normal": "res://assets/textures/pbr/dryBark/normal.png",
+      "roughness": "res://assets/textures/pbr/dryBark/roughness.png"
+    }
+  },
+  "foliage": {
+    "materialName": "bank:foliage",
+    "color": "#ffffff",
+    "roughness": 0.86,
+    "metalness": 0.02,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/foliage/albedo.png",
+      "normal": "res://assets/textures/pbr/foliage/normal.png",
+      "roughness": "res://assets/textures/pbr/foliage/roughness.png",
+      "ao": "res://assets/textures/pbr/foliage/ao.png"
+    }
+  },
+  "snowFoliage": {
+    "materialName": "bank:snowFoliage",
+    "color": "#cfe0dc",
+    "roughness": 0.78,
+    "metalness": 0.03,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/snowFoliage/albedo.png",
+      "normal": "res://assets/textures/pbr/snowFoliage/normal.png",
+      "roughness": "res://assets/textures/pbr/snowFoliage/roughness.png"
+    }
+  },
+  "dryFoliage": {
+    "materialName": "bank:dryFoliage",
+    "color": "#c29e4c",
+    "roughness": 0.9,
+    "metalness": 0.01,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/dryFoliage/albedo.png",
+      "normal": "res://assets/textures/pbr/dryFoliage/normal.png",
+      "roughness": "res://assets/textures/pbr/dryFoliage/roughness.png"
+    }
+  },
+  "swampFoliage": {
+    "materialName": "bank:swampFoliage",
+    "color": "#62743b",
+    "roughness": 0.88,
+    "metalness": 0.02,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/swampFoliage/albedo.png",
+      "normal": "res://assets/textures/pbr/swampFoliage/normal.png",
+      "roughness": "res://assets/textures/pbr/swampFoliage/roughness.png"
+    }
+  },
+  "moss": {
+    "materialName": "bank:moss",
+    "color": "#ffffff",
+    "roughness": 0.95,
+    "metalness": 0.01,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/moss/albedo.png",
+      "normal": "res://assets/textures/pbr/moss/normal.png",
+      "roughness": "res://assets/textures/pbr/moss/roughness.png",
+      "ao": "res://assets/textures/pbr/moss/ao.png"
+    }
+  },
+  "reed": {
+    "materialName": "bank:reed",
+    "color": "#6f7f3f",
+    "roughness": 0.88,
+    "metalness": 0.01,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": true,
+    "uvRepeat": [
+      1,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/reed/albedo.png",
+      "normal": "res://assets/textures/pbr/reed/normal.png",
+      "roughness": "res://assets/textures/pbr/reed/roughness.png"
+    }
+  },
+  "flower": {
+    "materialName": "bank:flower",
+    "color": "#ffffff",
+    "roughness": 0.75,
+    "metalness": 0.01,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": true,
+    "uvRepeat": [
+      1,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/flower/albedo.png",
+      "normal": "res://assets/textures/pbr/flower/normal.png",
+      "roughness": "res://assets/textures/pbr/flower/roughness.png"
+    }
+  },
+  "rock": {
+    "materialName": "bank:rock",
+    "color": "#ffffff",
+    "roughness": 0.92,
+    "metalness": 0.05,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/rock/albedo.png",
+      "normal": "res://assets/textures/pbr/rock/normal.png",
+      "roughness": "res://assets/textures/pbr/rock/roughness.png",
+      "ao": "res://assets/textures/pbr/rock/ao.png"
+    }
+  },
+  "metalOre": {
+    "materialName": "bank:metalOre",
+    "color": "#c96c3b",
+    "roughness": 0.42,
+    "metalness": 0.78,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/metalOre/albedo.png",
+      "normal": "res://assets/textures/pbr/metalOre/normal.png",
+      "roughness": "res://assets/textures/pbr/metalOre/roughness.png"
+    }
+  },
+  "hqmOre": {
+    "materialName": "bank:hqmOre",
+    "color": "#7dd3fc",
+    "roughness": 0.25,
+    "metalness": 0.92,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      1,
+      1
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/hqmOre/albedo.png",
+      "normal": "res://assets/textures/pbr/hqmOre/normal.png",
+      "roughness": "res://assets/textures/pbr/hqmOre/roughness.png"
+    }
+  },
+  "sulfurOre": {
+    "materialName": "bank:sulfurOre",
+    "color": "#e6c32e",
+    "roughness": 0.48,
+    "metalness": 0.18,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/sulfurOre/albedo.png",
+      "normal": "res://assets/textures/pbr/sulfurOre/normal.png",
+      "roughness": "res://assets/textures/pbr/sulfurOre/roughness.png"
+    }
+  },
+  "hempLeaf": {
+    "materialName": "bank:hempLeaf",
+    "color": "#56a33e",
+    "roughness": 0.8,
+    "metalness": 0.02,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/hempLeaf/albedo.png",
+      "normal": "res://assets/textures/pbr/hempLeaf/normal.png"
+    }
+  },
+  "carBody": {
+    "materialName": "bank:carBody",
+    "color": "#8f9aa3",
+    "roughness": 0.68,
+    "metalness": 0.62,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/carBody/albedo.png",
+      "normal": "res://assets/textures/pbr/carBody/normal.png",
+      "roughness": "res://assets/textures/pbr/carBody/roughness.png",
+      "metalness": "res://assets/textures/pbr/carBody/metalness.png"
+    }
+  },
+  "carGlass": {
+    "materialName": "bank:carGlass",
+    "color": "#22333f",
+    "roughness": 0.18,
+    "metalness": 0.35,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": true,
+    "opacity": 0.62,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      1,
+      1
+    ],
+    "textures": {}
+  },
+  "tireRubber": {
+    "materialName": "bank:tireRubber",
+    "color": "#ffffff",
+    "roughness": 0.92,
+    "metalness": 0.05,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      3,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/tireRubber/albedo.png",
+      "normal": "res://assets/textures/pbr/tireRubber/normal.png",
+      "roughness": "res://assets/textures/pbr/tireRubber/roughness.png",
+      "ao": "res://assets/textures/pbr/tireRubber/ao.png"
+    }
+  },
+  "alloyRim": {
+    "materialName": "bank:alloyRim",
+    "color": "#9aa3af",
+    "roughness": 0.42,
+    "metalness": 0.85,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/alloyRim/albedo.png",
+      "normal": "res://assets/textures/pbr/alloyRim/normal.png",
+      "roughness": "res://assets/textures/pbr/alloyRim/roughness.png",
+      "metalness": "res://assets/textures/pbr/alloyRim/metalness.png"
+    }
+  },
+  "boatTube": {
+    "materialName": "bank:boatTube",
+    "color": "#334155",
+    "roughness": 0.62,
+    "metalness": 0.12,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/boatTube/albedo.png",
+      "normal": "res://assets/textures/pbr/boatTube/normal.png",
+      "roughness": "res://assets/textures/pbr/boatTube/roughness.png"
+    }
+  },
+  "tarpCanvas": {
+    "materialName": "bank:tarpCanvas",
+    "color": "#627358",
+    "roughness": 0.88,
+    "metalness": 0.03,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": true,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/tarpCanvas/albedo.png",
+      "normal": "res://assets/textures/pbr/tarpCanvas/normal.png",
+      "roughness": "res://assets/textures/pbr/tarpCanvas/roughness.png"
+    }
+  },
+  "skin": {
+    "materialName": "bank:skin",
+    "color": "#ffffff",
+    "roughness": 0.74,
+    "metalness": 0.02,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/skin/albedo.png",
+      "normal": "res://assets/textures/pbr/skin/normal.png",
+      "roughness": "res://assets/textures/pbr/skin/roughness.png",
+      "ao": "res://assets/textures/pbr/skin/ao.png"
+    }
+  },
+  "tacticalFabric": {
+    "materialName": "bank:tacticalFabric",
+    "color": "#525e4a",
+    "roughness": 0.86,
+    "metalness": 0.04,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/tacticalFabric/albedo.png",
+      "normal": "res://assets/textures/pbr/tacticalFabric/normal.png",
+      "roughness": "res://assets/textures/pbr/tacticalFabric/roughness.png",
+      "ao": "res://assets/textures/pbr/tacticalFabric/ao.png"
+    }
+  },
+  "hazmatSuit": {
+    "materialName": "bank:hazmatSuit",
+    "color": "#dca514",
+    "roughness": 0.46,
+    "metalness": 0.08,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/hazmatSuit/albedo.png",
+      "normal": "res://assets/textures/pbr/hazmatSuit/normal.png",
+      "roughness": "res://assets/textures/pbr/hazmatSuit/roughness.png",
+      "ao": "res://assets/textures/pbr/hazmatSuit/ao.png"
+    }
+  },
+  "scientistSuit": {
+    "materialName": "bank:scientistSuit",
+    "color": "#3b5894",
+    "roughness": 0.42,
+    "metalness": 0.08,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/scientistSuit/albedo.png",
+      "normal": "res://assets/textures/pbr/scientistSuit/normal.png",
+      "roughness": "res://assets/textures/pbr/scientistSuit/roughness.png",
+      "ao": "res://assets/textures/pbr/scientistSuit/ao.png"
+    }
+  },
+  "heavyArmorSuit": {
+    "materialName": "bank:heavyArmorSuit",
+    "color": "#34482a",
+    "roughness": 0.56,
+    "metalness": 0.06,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/heavyArmorSuit/albedo.png",
+      "normal": "res://assets/textures/pbr/heavyArmorSuit/normal.png",
+      "roughness": "res://assets/textures/pbr/heavyArmorSuit/roughness.png",
+      "ao": "res://assets/textures/pbr/heavyArmorSuit/ao.png"
+    }
+  },
+  "traderCloth": {
+    "materialName": "bank:traderCloth",
+    "color": "#7b5d3f",
+    "roughness": 0.88,
+    "metalness": 0.03,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/traderCloth/albedo.png",
+      "normal": "res://assets/textures/pbr/traderCloth/normal.png",
+      "roughness": "res://assets/textures/pbr/traderCloth/roughness.png",
+      "ao": "res://assets/textures/pbr/traderCloth/ao.png"
+    }
+  },
+  "pantsFabric": {
+    "materialName": "bank:pantsFabric",
+    "color": "#32373e",
+    "roughness": 0.88,
+    "metalness": 0.04,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/pantsFabric/albedo.png",
+      "normal": "res://assets/textures/pbr/pantsFabric/normal.png",
+      "roughness": "res://assets/textures/pbr/pantsFabric/roughness.png",
+      "ao": "res://assets/textures/pbr/pantsFabric/ao.png"
+    }
+  },
+  "leatherDark": {
+    "materialName": "bank:leatherDark",
+    "color": "#ffffff",
+    "roughness": 0.72,
+    "metalness": 0.05,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/leatherDark/albedo.png",
+      "normal": "res://assets/textures/pbr/leatherDark/normal.png",
+      "roughness": "res://assets/textures/pbr/leatherDark/roughness.png",
+      "ao": "res://assets/textures/pbr/leatherDark/ao.png"
+    }
+  },
+  "polymerDark": {
+    "materialName": "bank:polymerDark",
+    "color": "#26292e",
+    "roughness": 0.58,
+    "metalness": 0.14,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/polymerDark/albedo.png",
+      "normal": "res://assets/textures/pbr/polymerDark/normal.png",
+      "roughness": "res://assets/textures/pbr/polymerDark/roughness.png",
+      "ao": "res://assets/textures/pbr/polymerDark/ao.png"
+    }
+  },
+  "gloveRubber": {
+    "materialName": "bank:gloveRubber",
+    "color": "#1d2024",
+    "roughness": 0.52,
+    "metalness": 0.12,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/gloveRubber/albedo.png",
+      "normal": "res://assets/textures/pbr/gloveRubber/normal.png",
+      "roughness": "res://assets/textures/pbr/gloveRubber/roughness.png"
+    }
+  },
+  "gunmetal": {
+    "materialName": "bank:gunmetal",
+    "color": "#ffffff",
+    "roughness": 0.82,
+    "metalness": 0.92,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      1,
+      1
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/gunmetal/albedo.png",
+      "normal": "res://assets/textures/pbr/gunmetal/normal.png",
+      "roughness": "res://assets/textures/pbr/gunmetal/roughness.png",
+      "metalness": "res://assets/textures/pbr/gunmetal/metalness.png"
+    }
+  },
+  "walnutWood": {
+    "materialName": "bank:walnutWood",
+    "color": "#6b4226",
+    "roughness": 0.68,
+    "metalness": 0.05,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/walnutWood/albedo.png",
+      "normal": "res://assets/textures/pbr/walnutWood/normal.png",
+      "roughness": "res://assets/textures/pbr/walnutWood/roughness.png"
+    }
+  },
+  "hazardYellow": {
+    "materialName": "bank:hazardYellow",
+    "color": "#ffffff",
+    "roughness": 0.62,
+    "metalness": 0.65,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/hazardYellow/albedo.png",
+      "normal": "res://assets/textures/pbr/hazardYellow/normal.png",
+      "roughness": "res://assets/textures/pbr/hazardYellow/roughness.png",
+      "ao": "res://assets/textures/pbr/hazardYellow/ao.png",
+      "metalness": "res://assets/textures/pbr/hazardYellow/metalness.png"
+    }
+  },
+  "peelingPlaster": {
+    "materialName": "bank:peelingPlaster",
+    "color": "#ffffff",
+    "roughness": 0.9,
+    "metalness": 0.04,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      1
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/peelingPlaster/albedo.png",
+      "normal": "res://assets/textures/pbr/peelingPlaster/normal.png",
+      "roughness": "res://assets/textures/pbr/peelingPlaster/roughness.png",
+      "ao": "res://assets/textures/pbr/peelingPlaster/ao.png"
+    }
+  },
+  "shopTileFloor": {
+    "materialName": "bank:shopTileFloor",
+    "color": "#ffffff",
+    "roughness": 0.78,
+    "metalness": 0.05,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      4,
+      4
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/shopTileFloor/albedo.png",
+      "normal": "res://assets/textures/pbr/shopTileFloor/normal.png",
+      "roughness": "res://assets/textures/pbr/shopTileFloor/roughness.png",
+      "ao": "res://assets/textures/pbr/shopTileFloor/ao.png"
+    }
+  },
+  "gasWhiteMetal": {
+    "materialName": "bank:gasWhiteMetal",
+    "color": "#ffffff",
+    "roughness": 0.76,
+    "metalness": 0.58,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      3,
+      1
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/gasWhiteMetal/albedo.png",
+      "normal": "res://assets/textures/pbr/gasWhiteMetal/normal.png",
+      "roughness": "res://assets/textures/pbr/gasWhiteMetal/roughness.png",
+      "ao": "res://assets/textures/pbr/gasWhiteMetal/ao.png",
+      "metalness": "res://assets/textures/pbr/gasWhiteMetal/metalness.png"
+    }
+  },
+  "gasBlueTrim": {
+    "materialName": "bank:gasBlueTrim",
+    "color": "#5c89aa",
+    "roughness": 0.55,
+    "metalness": 0.65,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/gasBlueTrim/albedo.png",
+      "normal": "res://assets/textures/pbr/gasBlueTrim/normal.png",
+      "roughness": "res://assets/textures/pbr/gasBlueTrim/roughness.png",
+      "metalness": "res://assets/textures/pbr/gasBlueTrim/metalness.png"
+    }
+  },
+  "crackedPadConcrete": {
+    "materialName": "bank:crackedPadConcrete",
+    "color": "#ffffff",
+    "roughness": 0.92,
+    "metalness": 0.04,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      5,
+      5
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/crackedPadConcrete/albedo.png",
+      "normal": "res://assets/textures/pbr/crackedPadConcrete/normal.png",
+      "roughness": "res://assets/textures/pbr/crackedPadConcrete/roughness.png",
+      "ao": "res://assets/textures/pbr/crackedPadConcrete/ao.png"
+    }
+  },
+  "shelfWhiteMetal": {
+    "materialName": "bank:shelfWhiteMetal",
+    "color": "#d8dce0",
+    "roughness": 0.56,
+    "metalness": 0.42,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/shelfWhiteMetal/albedo.png",
+      "normal": "res://assets/textures/pbr/shelfWhiteMetal/normal.png",
+      "roughness": "res://assets/textures/pbr/shelfWhiteMetal/roughness.png"
+    }
+  },
+  "marketGreenSiding": {
+    "materialName": "bank:marketGreenSiding",
+    "color": "#ffffff",
+    "roughness": 0.72,
+    "metalness": 0.54,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      3,
+      1
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/marketGreenSiding/albedo.png",
+      "normal": "res://assets/textures/pbr/marketGreenSiding/normal.png",
+      "roughness": "res://assets/textures/pbr/marketGreenSiding/roughness.png",
+      "ao": "res://assets/textures/pbr/marketGreenSiding/ao.png",
+      "metalness": "res://assets/textures/pbr/marketGreenSiding/metalness.png"
+    }
+  },
+  "marketCreamSiding": {
+    "materialName": "bank:marketCreamSiding",
+    "color": "#ffffff",
+    "roughness": 0.74,
+    "metalness": 0.5,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      3,
+      1
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/marketCreamSiding/albedo.png",
+      "normal": "res://assets/textures/pbr/marketCreamSiding/normal.png",
+      "roughness": "res://assets/textures/pbr/marketCreamSiding/roughness.png",
+      "ao": "res://assets/textures/pbr/marketCreamSiding/ao.png",
+      "metalness": "res://assets/textures/pbr/marketCreamSiding/metalness.png"
+    }
+  },
+  "marketRedFascia": {
+    "materialName": "bank:marketRedFascia",
+    "color": "#ffffff",
+    "roughness": 0.72,
+    "metalness": 0.52,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      3,
+      1
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/marketRedFascia/albedo.png",
+      "normal": "res://assets/textures/pbr/marketRedFascia/normal.png",
+      "roughness": "res://assets/textures/pbr/marketRedFascia/roughness.png",
+      "ao": "res://assets/textures/pbr/marketRedFascia/ao.png",
+      "metalness": "res://assets/textures/pbr/marketRedFascia/metalness.png"
+    }
+  },
+  "marketOliveVent": {
+    "materialName": "bank:marketOliveVent",
+    "color": "#ffffff",
+    "roughness": 0.68,
+    "metalness": 0.62,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      1,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/marketOliveVent/albedo.png",
+      "normal": "res://assets/textures/pbr/marketOliveVent/normal.png",
+      "roughness": "res://assets/textures/pbr/marketOliveVent/roughness.png",
+      "ao": "res://assets/textures/pbr/marketOliveVent/ao.png",
+      "metalness": "res://assets/textures/pbr/marketOliveVent/metalness.png"
+    }
+  },
+  "chainLinkFence": {
+    "materialName": "bank:chainLinkFence",
+    "color": "#ffffff",
+    "roughness": 0.74,
+    "metalness": 0.65,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0.45,
+    "doubleSided": true,
+    "uvRepeat": [
+      4,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/chainLinkFence/albedo.png",
+      "normal": "res://assets/textures/pbr/chainLinkFence/normal.png"
+    }
+  },
+  "wbGreenMetal": {
+    "materialName": "bank:wbGreenMetal",
+    "color": "#ffffff",
+    "roughness": 0.66,
+    "metalness": 0.62,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      1,
+      1
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/wbGreenMetal/albedo.png",
+      "normal": "res://assets/textures/pbr/wbGreenMetal/normal.png",
+      "roughness": "res://assets/textures/pbr/wbGreenMetal/roughness.png",
+      "ao": "res://assets/textures/pbr/wbGreenMetal/ao.png",
+      "metalness": "res://assets/textures/pbr/wbGreenMetal/metalness.png"
+    }
+  },
+  "wbOliveMetal": {
+    "materialName": "bank:wbOliveMetal",
+    "color": "#76825b",
+    "roughness": 0.72,
+    "metalness": 0.56,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      1,
+      1
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/wbOliveMetal/albedo.png",
+      "normal": "res://assets/textures/pbr/wbOliveMetal/normal.png",
+      "roughness": "res://assets/textures/pbr/wbOliveMetal/roughness.png"
+    }
+  },
+  "wbBlueMetal": {
+    "materialName": "bank:wbBlueMetal",
+    "color": "#265985",
+    "roughness": 0.48,
+    "metalness": 0.64,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      2,
+      2
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/wbBlueMetal/albedo.png",
+      "normal": "res://assets/textures/pbr/wbBlueMetal/normal.png",
+      "roughness": "res://assets/textures/pbr/wbBlueMetal/roughness.png"
+    }
+  },
+  "wbGraffitiBoard": {
+    "materialName": "bank:wbGraffitiBoard",
+    "color": "#ffffff",
+    "roughness": 0.84,
+    "metalness": 0.25,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      1,
+      1
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/wbGraffitiBoard/albedo.png",
+      "normal": "res://assets/textures/pbr/wbGraffitiBoard/normal.png",
+      "roughness": "res://assets/textures/pbr/wbGraffitiBoard/roughness.png",
+      "ao": "res://assets/textures/pbr/wbGraffitiBoard/ao.png"
+    }
+  },
+  "wbPegboard": {
+    "materialName": "bank:wbPegboard",
+    "color": "#ffffff",
+    "roughness": 0.85,
+    "metalness": 0.14,
+    "emissive": "#000000",
+    "emissiveIntensity": 1,
+    "transparent": false,
+    "opacity": 1,
+    "alphaTest": 0,
+    "doubleSided": false,
+    "uvRepeat": [
+      1,
+      1
+    ],
+    "textures": {
+      "albedo": "res://assets/textures/pbr/wbPegboard/albedo.png",
+      "normal": "res://assets/textures/pbr/wbPegboard/normal.png",
+      "roughness": "res://assets/textures/pbr/wbPegboard/roughness.png"
+    }
+  }
+}

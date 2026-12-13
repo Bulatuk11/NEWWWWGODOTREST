@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://b2113d8qcwwl2"]
+
+[ext_resource type="Script" path="res://scripts/main/MainRoot.cs" id="1_main"]
+[ext_resource type="Script" path="res://scripts/ui/MainMenuUI.cs" id="2_menu"]
+
+[node name="MainRoot" type="Node"]
+script = ExtResource("1_main")
+
+[node name="MainMenuUI" type="CanvasLayer" parent="."]
+script = ExtResource("2_menu")

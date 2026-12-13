@@ -1,0 +1,61 @@
+[gd_scene load_steps=16 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/WorldSession.cs" id="1_ws"]
+[ext_resource type="PackedScene" path="res://scenes/player/Player.tscn" id="2_player"]
+[ext_resource type="Script" path="res://scripts/world/TerrainChunkStreamer.cs" id="3_terrain"]
+[ext_resource type="Script" path="res://scripts/world/WaterSystem.cs" id="4_water"]
+[ext_resource type="Script" path="res://scripts/world/GrassSystem.cs" id="5_grass"]
+[ext_resource type="Script" path="res://scripts/world/WeatherDayNight.cs" id="6_weather"]
+[ext_resource type="Script" path="res://scripts/world/ResourceNodeManager.cs" id="7_res"]
+[ext_resource type="Script" path="res://scripts/world/MonumentManager.cs" id="8_mon"]
+[ext_resource type="Script" path="res://scripts/crafting/ProcessingStation.cs" id="9_proc"]
+[ext_resource type="Script" path="res://scripts/world/WorldEventManager.cs" id="10_evt"]
+[ext_resource type="Script" path="res://scripts/building/BuildingManager.cs" id="11_bld"]
+[ext_resource type="Script" path="res://scripts/npc/NpcManager.cs" id="12_npc"]
+[ext_resource type="Script" path="res://scripts/animals/WildlifeManager.cs" id="13_wild"]
+[ext_resource type="Script" path="res://scripts/vehicles/VehicleManager.cs" id="14_veh"]
+[ext_resource type="Script" path="res://scripts/ui/GameHudAndMenus.cs" id="15_hud"]
+
+[node name="WorldSession" type="Node3D"]
+script = ExtResource("1_ws")
+
+[node name="PlayerController" parent="." instance=ExtResource("2_player")]
+
+[node name="TerrainChunkStreamer" type="Node3D" parent="."]
+script = ExtResource("3_terrain")
+
+[node name="WaterSystem" type="Node3D" parent="."]
+script = ExtResource("4_water")
+
+[node name="GrassSystem" type="Node3D" parent="."]
+script = ExtResource("5_grass")
+
+[node name="WeatherDayNight" type="Node3D" parent="."]
+script = ExtResource("6_weather")
+
+[node name="ResourceNodeManager" type="Node3D" parent="."]
+script = ExtResource("7_res")
+
+[node name="MonumentManager" type="Node3D" parent="."]
+script = ExtResource("8_mon")
+
+[node name="ProcessingStationManager" type="Node" parent="."]
+script = ExtResource("9_proc")
+
+[node name="WorldEventManager" type="Node3D" parent="."]
+script = ExtResource("10_evt")
+
+[node name="BuildingManager" type="Node3D" parent="."]
+script = ExtResource("11_bld")
+
+[node name="NpcManager" type="Node3D" parent="."]
+script = ExtResource("12_npc")
+
+[node name="WildlifeManager" type="Node3D" parent="."]
+script = ExtResource("13_wild")
+
+[node name="VehicleManager" type="Node3D" parent="."]
+script = ExtResource("14_veh")
+
+[node name="GameHudAndMenus" type="CanvasLayer" parent="."]
+script = ExtResource("15_hud")

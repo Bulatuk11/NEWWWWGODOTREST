@@ -1,0 +1,476 @@
+{
+  "wb1": [
+    {
+      "id": "wb1_hatchet",
+      "recipeId": "r_metal_hatchet",
+      "itemId": "metal_hatchet",
+      "tier": 1,
+      "col": 1.5,
+      "row": 0,
+      "cost": 75,
+      "parentIds": [],
+      "branchLabel": "Инструменты и Оружие"
+    },
+    {
+      "id": "wb1_pickaxe",
+      "recipeId": "r_metal_pickaxe",
+      "itemId": "metal_pickaxe",
+      "tier": 1,
+      "col": 2.3,
+      "row": 1,
+      "cost": 75,
+      "parentIds": [
+        "wb1_hatchet"
+      ]
+    },
+    {
+      "id": "wb1_crossbow",
+      "recipeId": "r_crossbow",
+      "itemId": "crossbow",
+      "tier": 1,
+      "col": 0.7,
+      "row": 1,
+      "cost": 75,
+      "parentIds": [
+        "wb1_hatchet"
+      ]
+    },
+    {
+      "id": "wb1_knife",
+      "recipeId": "r_combat_knife",
+      "itemId": "combat_knife",
+      "tier": 1,
+      "col": 2.3,
+      "row": 2,
+      "cost": 20,
+      "parentIds": [
+        "wb1_pickaxe"
+      ]
+    },
+    {
+      "id": "wb1_waterpipe",
+      "recipeId": "r_waterpipe",
+      "itemId": "waterpipe_shotgun",
+      "tier": 1,
+      "col": 0.7,
+      "row": 2,
+      "cost": 75,
+      "parentIds": [
+        "wb1_crossbow"
+      ]
+    },
+    {
+      "id": "wb1_revolver",
+      "recipeId": "r_revolver",
+      "itemId": "revolver",
+      "tier": 1,
+      "col": 1.5,
+      "row": 3,
+      "cost": 75,
+      "parentIds": [
+        "wb1_waterpipe",
+        "wb1_knife"
+      ]
+    },
+    {
+      "id": "wb1_pistol_ammo",
+      "recipeId": "r_pistol_ammo",
+      "itemId": "pistol_ammo",
+      "tier": 1,
+      "col": 0.7,
+      "row": 4,
+      "cost": 75,
+      "parentIds": [
+        "wb1_revolver"
+      ]
+    },
+    {
+      "id": "wb1_shotgun_shell",
+      "recipeId": "r_shotgun_shell",
+      "itemId": "shotgun_shell",
+      "tier": 1,
+      "col": 2.3,
+      "row": 4,
+      "cost": 75,
+      "parentIds": [
+        "wb1_revolver"
+      ]
+    },
+    {
+      "id": "wb1_satchel",
+      "recipeId": "r_satchel",
+      "itemId": "satchel_charge",
+      "tier": 1,
+      "col": 1.5,
+      "row": 5,
+      "cost": 125,
+      "parentIds": [
+        "wb1_pistol_ammo",
+        "wb1_shotgun_shell"
+      ]
+    },
+    {
+      "id": "wb1_gloves",
+      "recipeId": "r_tactical_gloves",
+      "itemId": "tactical_gloves",
+      "tier": 1,
+      "col": 4.5,
+      "row": 0,
+      "cost": 20,
+      "parentIds": [],
+      "branchLabel": "Экипировка и Медицина"
+    },
+    {
+      "id": "wb1_antirad",
+      "recipeId": "r_antirad",
+      "itemId": "antirad_pills",
+      "tier": 1,
+      "col": 4.5,
+      "row": 1,
+      "cost": 20,
+      "parentIds": [
+        "wb1_gloves"
+      ]
+    },
+    {
+      "id": "wb1_respirator",
+      "recipeId": "r_respirator",
+      "itemId": "respirator_mask",
+      "tier": 1,
+      "col": 3.9,
+      "row": 2,
+      "cost": 75,
+      "parentIds": [
+        "wb1_antirad"
+      ]
+    },
+    {
+      "id": "wb1_backpack",
+      "recipeId": "r_tactical_backpack",
+      "itemId": "tactical_backpack",
+      "tier": 1,
+      "col": 5.1,
+      "row": 2,
+      "cost": 75,
+      "parentIds": [
+        "wb1_antirad"
+      ]
+    },
+    {
+      "id": "wb1_research_table",
+      "recipeId": "r_research_table",
+      "itemId": "research_table",
+      "tier": 1,
+      "col": 6.7,
+      "row": 0,
+      "cost": 0,
+      "parentIds": [],
+      "branchLabel": "База и Станции"
+    },
+    {
+      "id": "wb1_refinery",
+      "recipeId": "r_refinery",
+      "itemId": "refinery",
+      "tier": 1,
+      "col": 6.7,
+      "row": 1,
+      "cost": 75,
+      "parentIds": [
+        "wb1_research_table"
+      ]
+    },
+    {
+      "id": "wb1_wb2",
+      "recipeId": "r_wb2",
+      "itemId": "workbench_2",
+      "tier": 1,
+      "col": 6.7,
+      "row": 2,
+      "cost": 0,
+      "parentIds": [
+        "wb1_refinery"
+      ]
+    }
+  ],
+  "wb2": [
+    {
+      "id": "wb2_hazmat",
+      "recipeId": "r_hazmat",
+      "itemId": "hazmat_suit",
+      "tier": 2,
+      "col": 1.1,
+      "row": 0,
+      "cost": 125,
+      "parentIds": [],
+      "branchLabel": "Броня и Медицина"
+    },
+    {
+      "id": "wb2_syringe",
+      "recipeId": "r_syringe",
+      "itemId": "medical_syringe",
+      "tier": 2,
+      "col": 0.4,
+      "row": 1,
+      "cost": 75,
+      "parentIds": [
+        "wb2_hazmat"
+      ]
+    },
+    {
+      "id": "wb2_coffee",
+      "recipeId": "r_coffee_helmet",
+      "itemId": "coffee_can_helmet",
+      "tier": 2,
+      "col": 1.8,
+      "row": 1,
+      "cost": 75,
+      "parentIds": [
+        "wb2_hazmat"
+      ]
+    },
+    {
+      "id": "wb2_medkit",
+      "recipeId": "r_medkit",
+      "itemId": "medkit",
+      "tier": 2,
+      "col": 0.4,
+      "row": 2,
+      "cost": 75,
+      "parentIds": [
+        "wb2_syringe"
+      ]
+    },
+    {
+      "id": "wb2_roadsign_kilt",
+      "recipeId": "r_roadsign_kilt",
+      "itemId": "roadsign_kilt",
+      "tier": 2,
+      "col": 1.4,
+      "row": 2,
+      "cost": 125,
+      "parentIds": [
+        "wb2_coffee"
+      ]
+    },
+    {
+      "id": "wb2_roadsign",
+      "recipeId": "r_roadsign",
+      "itemId": "roadsign_armor",
+      "tier": 2,
+      "col": 2.4,
+      "row": 2,
+      "cost": 125,
+      "parentIds": [
+        "wb2_coffee"
+      ]
+    },
+    {
+      "id": "wb2_heavy_armor",
+      "recipeId": "r_heavy_armor",
+      "itemId": "heavy_armor",
+      "tier": 2,
+      "col": 1.9,
+      "row": 3,
+      "cost": 125,
+      "parentIds": [
+        "wb2_roadsign_kilt",
+        "wb2_roadsign"
+      ]
+    },
+    {
+      "id": "wb2_salv_axe",
+      "recipeId": "r_salvaged_axe",
+      "itemId": "salvaged_axe",
+      "tier": 2,
+      "col": 4.4,
+      "row": 0,
+      "cost": 125,
+      "parentIds": [],
+      "branchLabel": "Вооружение и Инструменты"
+    },
+    {
+      "id": "wb2_salv_pick",
+      "recipeId": "r_salvaged_icepick",
+      "itemId": "salvaged_icepick",
+      "tier": 2,
+      "col": 4.4,
+      "row": 1,
+      "cost": 125,
+      "parentIds": [
+        "wb2_salv_axe"
+      ]
+    },
+    {
+      "id": "wb2_shotgun",
+      "recipeId": "r_shotgun",
+      "itemId": "pump_shotgun",
+      "tier": 2,
+      "col": 3.7,
+      "row": 2,
+      "cost": 125,
+      "parentIds": [
+        "wb2_salv_pick"
+      ]
+    },
+    {
+      "id": "wb2_m92",
+      "recipeId": "r_m92",
+      "itemId": "m92_pistol",
+      "tier": 2,
+      "col": 5.1,
+      "row": 2,
+      "cost": 125,
+      "parentIds": [
+        "wb2_salv_pick"
+      ]
+    },
+    {
+      "id": "wb2_smg",
+      "recipeId": "r_smg",
+      "itemId": "smg",
+      "tier": 2,
+      "col": 3.7,
+      "row": 3,
+      "cost": 125,
+      "parentIds": [
+        "wb2_shotgun",
+        "wb2_m92"
+      ]
+    },
+    {
+      "id": "wb2_sar",
+      "recipeId": "r_sar",
+      "itemId": "semi_auto_rifle",
+      "tier": 2,
+      "col": 5.1,
+      "row": 3,
+      "cost": 125,
+      "parentIds": [
+        "wb2_shotgun",
+        "wb2_m92"
+      ]
+    },
+    {
+      "id": "wb2_rifle_ammo",
+      "recipeId": "r_rifle_ammo",
+      "itemId": "rifle_ammo",
+      "tier": 2,
+      "col": 4.4,
+      "row": 4,
+      "cost": 125,
+      "parentIds": [
+        "wb2_smg",
+        "wb2_sar"
+      ]
+    },
+    {
+      "id": "wb2_launcher",
+      "recipeId": "r_launcher",
+      "itemId": "rocket_launcher",
+      "tier": 2,
+      "col": 4.4,
+      "row": 5,
+      "cost": 500,
+      "parentIds": [
+        "wb2_rifle_ammo"
+      ]
+    },
+    {
+      "id": "wb2_rocket",
+      "recipeId": "r_rocket",
+      "itemId": "rocket",
+      "tier": 2,
+      "col": 4.4,
+      "row": 6,
+      "cost": 125,
+      "parentIds": [
+        "wb2_launcher"
+      ]
+    },
+    {
+      "id": "wb2_wb3",
+      "recipeId": "r_wb3",
+      "itemId": "workbench_3",
+      "tier": 2,
+      "col": 6.4,
+      "row": 0,
+      "cost": 0,
+      "parentIds": [],
+      "branchLabel": "Развитие базы"
+    }
+  ],
+  "wb3": [
+    {
+      "id": "wb3_mp5",
+      "recipeId": "r_mp5",
+      "itemId": "mp5",
+      "tier": 3,
+      "col": 3.2,
+      "row": 0,
+      "cost": 500,
+      "parentIds": [],
+      "branchLabel": "Военное вооружение и МВК"
+    },
+    {
+      "id": "wb3_facemask",
+      "recipeId": "r_metal_facemask",
+      "itemId": "metal_facemask",
+      "tier": 3,
+      "col": 1.7,
+      "row": 1,
+      "cost": 500,
+      "parentIds": [
+        "wb3_mp5"
+      ]
+    },
+    {
+      "id": "wb3_chestplate",
+      "recipeId": "r_metal_chest",
+      "itemId": "metal_chestplate",
+      "tier": 3,
+      "col": 3.2,
+      "row": 1,
+      "cost": 500,
+      "parentIds": [
+        "wb3_mp5"
+      ]
+    },
+    {
+      "id": "wb3_c4",
+      "recipeId": "r_c4",
+      "itemId": "c4_charge",
+      "tier": 3,
+      "col": 5,
+      "row": 1,
+      "cost": 500,
+      "parentIds": [
+        "wb3_mp5"
+      ]
+    },
+    {
+      "id": "wb3_ak47",
+      "recipeId": "r_ak47",
+      "itemId": "assault_rifle",
+      "tier": 3,
+      "col": 2.45,
+      "row": 2,
+      "cost": 500,
+      "parentIds": [
+        "wb3_facemask",
+        "wb3_chestplate"
+      ]
+    },
+    {
+      "id": "wb3_sniper",
+      "recipeId": "r_sniper",
+      "itemId": "bolt_sniper",
+      "tier": 3,
+      "col": 2.45,
+      "row": 3,
+      "cost": 500,
+      "parentIds": [
+        "wb3_ak47"
+      ]
+    }
+  ]
+}

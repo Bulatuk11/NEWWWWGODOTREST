@@ -1,0 +1,48 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/player/PlayerController.cs" id="1_pc"]
+[ext_resource type="Script" path="res://scripts/player/PlayerVitals.cs" id="2_pv"]
+[ext_resource type="Script" path="res://scripts/inventory/InventorySystem.cs" id="3_inv"]
+[ext_resource type="Script" path="res://scripts/crafting/CraftingManager.cs" id="4_craft"]
+[ext_resource type="Script" path="res://scripts/weapons/WeaponController.cs" id="5_wpn"]
+[ext_resource type="Script" path="res://scripts/player/FirstPersonViewmodel.cs" id="6_vm"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_player"]
+radius = 0.38
+height = 1.78
+
+[node name="PlayerController" type="CharacterBody3D"]
+script = ExtResource("1_pc")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.89, 0)
+shape = SubResource("CapsuleShape3D_player")
+
+[node name="PlayerVitals" type="Node" parent="."]
+script = ExtResource("2_pv")
+
+[node name="InventorySystem" type="Node" parent="."]
+script = ExtResource("3_inv")
+
+[node name="CraftingManager" type="Node" parent="."]
+script = ExtResource("4_craft")
+
+[node name="WeaponController" type="Node" parent="."]
+script = ExtResource("5_wpn")
+
+[node name="HeadPivot" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.56, 0)
+
+[node name="Camera3D" type="Camera3D" parent="HeadPivot"]
+current = true
+fov = 75.0
+near = 0.05
+far = 850.0
+
+[node name="FirstPersonViewmodel" type="Node3D" parent="HeadPivot/Camera3D"]
+script = ExtResource("6_vm")
+
+[node name="InteractRay" type="RayCast3D" parent="HeadPivot/Camera3D"]
+target_position = Vector3(0, 0, -3.6)
+collide_with_areas = false
+collide_with_bodies = true
